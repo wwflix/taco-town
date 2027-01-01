@@ -28,7 +28,7 @@ Installation
 
 Clone the repository:
 
-git clone https://github.com/USERNAME/taco-town.git
+git clone https://github.com/wwflix/taco-town.git
 
 Install dependencies:
 
