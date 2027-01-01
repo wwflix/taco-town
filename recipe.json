@@ -1,7 +1,8 @@
 {
+  "type": "module"
   "scripts": {
   "start": "node index.js"
-}
+},
 
   
     "id": "0001",
