@@ -40,6 +40,7 @@ app.post("/recipe", (req, res) => {
   res.render("index.ejs", { recipe: data });
 });
 
-app.listen(port, () => {
+app.listen(port, "0.0.0.0", () => {
   console.log(`Server running on port: ${port}`);
 });
+
