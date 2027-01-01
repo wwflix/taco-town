@@ -1,5 +1,10 @@
-[
-  {
+{
+  "type": "module"
+  "scripts": {
+  "start": "node index.js"
+},
+
+  
     "id": "0001",
     "type": "taco",
     "name": "Chicken Taco",
@@ -109,4 +114,4 @@
       ]
     }
   }
-]
+  
