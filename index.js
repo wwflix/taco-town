@@ -1,7 +1,7 @@
 import express from "express";
 
 const app = express();
-const port = 3000;
+const port = process.env.PORT || 3000;
 
 const recipeJSON =
   '[{"id":"0001","type":"taco","name":"Chicken Taco","price":2.99,"ingredients":{"protein":{"name":"Chicken","preparation":"Grilled"},"salsa":{"name":"Tomato Salsa","spiciness":"Medium"},"toppings":[{"name":"Lettuce","quantity":"1 cup"},{"name":"Cheese","quantity":"1/2 cup"},{"name":"Guacamole","quantity":"2 tablespoons"},{"name":"Sour Cream","quantity":"2 tablespoons"}]}},{"id":"0002","type":"taco","name":"Beef Taco","price":3.49,"ingredients":{"protein":{"name":"Beef","preparation":"Seasoned and Grilled"},"salsa":{"name":"Salsa Verde","spiciness":"Hot"},"toppings":[{"name":"Onions","quantity":"1/4 cup"},{"name":"Cilantro","quantity":"2 tablespoons"},{"name":"Queso Fresco","quantity":"1/4 cup"}]}},{"id":"0003","type":"taco","name":"Fish Taco","price":4.99,"ingredients":{"protein":{"name":"Fish","preparation":"Battered and Fried"},"salsa":{"name":"Chipotle Mayo","spiciness":"Mild"},"toppings":[{"name":"Cabbage Slaw","quantity":"1 cup"},{"name":"Pico de Gallo","quantity":"1/2 cup"},{"name":"Lime Crema","quantity":"2 tablespoons"}]}}]';
